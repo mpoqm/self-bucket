@@ -1,12 +1,12 @@
 {
-    "version": "1.9.1",
+    "version": "1.9.3",
     "description": "图吧工具箱 WinUI 3 版。",
     "homepage": "https://github.com/luolangaga/tubatools",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/luolangaga/tubatools/releases/download/v1.9.1/TubaWinUi3_Portable_1.9.1_x64.zip",
-            "hash": "8bccec71536decc7725a40580c3c813750e2a3ac27a5feffdda31f5ca0b558b7",
+            "url": "https://github.com/luolangaga/tubatools/releases/download/v1.9.3/TubaWinUi3_Portable_1.9.3_x64.zip",
+            "hash": "fed544591805c607a91e6e1a4ed0089b3c8a02fc94bdba0888f8618779c96040",
             "extract_dir": "src"
         }
     },
