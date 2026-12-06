@@ -1,12 +1,12 @@
 {
-    "version": "1.9.3",
+    "version": "1.9.4",
     "description": "哔哩哔哩第三方 Windows 桌面客户端，支持视频播放、弹幕、登录、历史记录和收藏。",
     "homepage": "https://github.com/ABING1111/BiliDesk",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ABING1111/BiliDesk/releases/download/v1.9.3/BiliDesk-1.9.3-portable.zip",
-            "hash": "5b18a7e6e7377d81a5f50a0f911f2fc4fb11eb6e55e4001dd57c9a1e082a7e88"
+            "url": "https://github.com/ABING1111/BiliDesk/releases/download/v1.9.4/BiliDesk-1.9.4-portable.zip",
+            "hash": "c67f804e3eb9d02f1ecb3d7309bb1719fb971e96a3f5ea9b59c62834fa4c5d8b"
         }
     },
     "shortcuts": [
