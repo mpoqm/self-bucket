@@ -1,12 +1,12 @@
 {
-    "version": "0.14.19",
+    "version": "0.14.20",
     "description": "本地截图、批注和布局调整工具，可将修改意见整理为 AI 可读的结构化反馈。",
     "homepage": "https://github.com/Inginnng/EditHere",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Inginnng/EditHere/releases/download/v0.14.19/EditHere-win-x64.zip",
-            "hash": "1b9f5e4caab3c4f6ce6afd21943a18ff61f226328c6238dda6b674fabac950f6"
+            "url": "https://github.com/Inginnng/EditHere/releases/download/v0.14.20/EditHere-win-x64.zip",
+            "hash": "02c77f6f481a0ff3e618d03e8c8eca6e1cb794ddc19e46937731d5aa6a2d2c3f"
         }
     },
     "bin": "edithere-cli.exe",
