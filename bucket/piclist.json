@@ -1,16 +1,16 @@
 {
-    "version": "3.7.0",
+    "version": "3.7.1",
     "description": "PicList: cloud image hosting and picture bed management tool.",
     "homepage": "https://github.com/Kuingsmile/PicList",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Kuingsmile/PicList/releases/download/v3.7.0/PicList-Setup-3.7.0-x64-portable.7z",
-            "hash": "6359e0df45254e4f2a291bd5b5ec5eccf34e4846e901607cd78c47a9f0a4c012"
+            "url": "https://github.com/Kuingsmile/PicList/releases/download/v3.7.1/PicList-Setup-3.7.1-x64-portable.7z",
+            "hash": "71c6b1d800fadd8598af0015030dc58490c47391c3a589abe0c4038362dc077f"
         },
         "arm64": {
-            "url": "https://github.com/Kuingsmile/PicList/releases/download/v3.7.0/PicList-Setup-3.7.0-arm64-portable.7z",
-            "hash": "34edded19159741101d85c54bd2a56bed0ef4b2f7047ec90ca10ec5a92ccef52"
+            "url": "https://github.com/Kuingsmile/PicList/releases/download/v3.7.1/PicList-Setup-3.7.1-arm64-portable.7z",
+            "hash": "e865b0c206d2bc431aee84295acba8fa0570e493252adc98130d53822260f127"
         }
     },
     "shortcuts": [
