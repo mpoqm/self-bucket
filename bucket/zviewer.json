@@ -1,12 +1,12 @@
 {
-    "version": "5.5.6",
+    "version": "5.5.7",
     "description": "多人一起观影、听歌、语音聊天和屏幕分享平台。",
     "homepage": "https://github.com/Zero-wyc/ZViewer",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Zero-wyc/ZViewer/releases/download/v5.5.6/zviewer-windows-x64.zip",
-            "hash": "6f715a2673d6f66b78e882b61796844797c89eb2da324ba0db19bcd34806d088"
+            "url": "https://github.com/Zero-wyc/ZViewer/releases/download/v5.5.7/zviewer-windows-x64.zip",
+            "hash": "4e4a314743a3ad8d4abe245acb2d620755f9764fdd72fae3e3631304e65ed649"
         }
     },
     "persist": "config",
