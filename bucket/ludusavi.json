@@ -1,12 +1,12 @@
 {
-    "version": "0.31.0",
+    "version": "0.32.1",
     "description": "Game save backup tool.",
     "homepage": "https://ludusavi.com",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mtkennerly/ludusavi/releases/download/v0.31.0/ludusavi-v0.31.0-win64.zip",
-			"hash": "sha256:f47a8ad8c708f01d2eb124704973beffab205e292f5287a10fc4a101f8d68706"
+            "url": "https://github.com/mtkennerly/ludusavi/releases/download/v0.32.1/ludusavi-v0.32.1-win64.zip",
+            "hash": "54d7f2d086f42cb6713d5910f7596e57c26f7276d74efe5580fc1445f9c7998c"
         }
     },
     "bin": "ludusavi.exe",

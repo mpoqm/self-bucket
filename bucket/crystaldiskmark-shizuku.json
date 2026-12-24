@@ -1,64 +1,64 @@
 {
-  "version": "9.0.3",
-  "description": "A simple disk benchmark software with Shizuku themed UI",
-  "homepage": "https://crystalmark.info/en/software/crystaldiskmark/",
-  "license": "BSD-3-Clause",
-  "url": "https://sourceforge.net/projects/crystaldiskmark/files/9.0.3/CrystalDiskMark9_0_3Shizuku.zip",
-  "hash": "md5:7843935b5e5902a852533f2e2ef7940e",
-  "architecture": {
-    "64bit": {
-      "bin": [
-        [
-          "DiskMark64S.exe",
-          "DiskMark"
-        ]
-      ],
-      "shortcuts": [
-        [
-          "DiskMark64S.exe",
-          "CrystalDiskMark Shizuku Edition"
-        ]
-      ]
+    "version": "9.0.4",
+    "description": "A simple disk benchmark software with Shizuku themed UI",
+    "homepage": "https://crystalmark.info/en/software/crystaldiskmark/",
+    "license": "BSD-3-Clause",
+    "url": "https://sourceforge.net/projects/crystaldiskmark/files/9.0.4/CrystalDiskMark9_0_4Shizuku.zip",
+    "hash": "sha1:0810f8a95e2ef1e17a04b36176a89617f9c4abb7",
+    "architecture": {
+        "64bit": {
+            "bin": [
+                [
+                    "DiskMark64S.exe",
+                    "DiskMark"
+                ]
+            ],
+            "shortcuts": [
+                [
+                    "DiskMark64S.exe",
+                    "CrystalDiskMark Shizuku Edition"
+                ]
+            ]
+        },
+        "32bit": {
+            "bin": [
+                [
+                    "DiskMark32S.exe",
+                    "DiskMark"
+                ]
+            ],
+            "shortcuts": [
+                [
+                    "DiskMark32S.exe",
+                    "CrystalDiskMark Shizuku Edition"
+                ]
+            ]
+        },
+        "arm64": {
+            "bin": [
+                [
+                    "DiskMarkA64S.exe",
+                    "DiskMark"
+                ]
+            ],
+            "shortcuts": [
+                [
+                    "DiskMarkA64S.exe",
+                    "CrystalDiskMark Shizuku Edition"
+                ]
+            ]
+        }
     },
-    "32bit": {
-      "bin": [
-        [
-          "DiskMark32S.exe",
-          "DiskMark"
-        ]
-      ],
-      "shortcuts": [
-        [
-          "DiskMark32S.exe",
-          "CrystalDiskMark Shizuku Edition"
-        ]
-      ]
+    "persist": [
+        "DiskMark32S.ini",
+        "DiskMark64S.ini",
+        "DiskMarkA64S.ini"
+    ],
+    "checkver": {
+        "sourceforge": "crystaldiskmark",
+        "regex": "([\\d.a-zA-Z]+)/CrystalDiskMark.*Shizuku\\.zip"
     },
-    "arm64": {
-      "bin": [
-        [
-          "DiskMarkA64S.exe",
-          "DiskMark"
-        ]
-      ],
-      "shortcuts": [
-        [
-          "DiskMarkA64S.exe",
-          "CrystalDiskMark Shizuku Edition"
-        ]
-      ]
+    "autoupdate": {
+        "url": "https://sourceforge.net/projects/crystaldiskmark/files/$version/CrystalDiskMark$underscoreVersionShizuku.zip"
     }
-  },
-  "persist": [
-    "DiskMark32S.ini",
-    "DiskMark64S.ini",
-    "DiskMarkA64S.ini"
-  ],
-  "checkver": {
-    "sourceforge": "crystaldiskmark",
-    "regex": "([\\d.a-zA-Z]+)/CrystalDiskMark.*Shizuku\\.zip"
-  },
-  "autoupdate": {
-    "url": "https://sourceforge.net/projects/crystaldiskmark/files/$version/CrystalDiskMark$underscoreVersionShizuku.zip"
-  }
 }
